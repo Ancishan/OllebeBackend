@@ -1,0 +1,12 @@
+
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "OLLEBE Agency Management System API",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  }
+}
